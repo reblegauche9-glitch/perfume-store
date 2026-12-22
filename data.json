@@ -26,23 +26,23 @@
   "products": [
     {
       "id": "1",
-      "name": "Midnight Rose",
+      "name": "موج",
       "description": "خلطة ساحرة تجمع بين الوردة الدافئة والعود والفانيلا الفاخرة.",
-      "price": 550000,
-      "oldPrice": 700000,
+      "price": 1700,
+      "oldPrice": 2000,
       "discountLabel": "خصم 21%",
       "isOffer": true,
-      "image": "logo.png"
+      "image": "img_1797952728419.jpg"
     },
     {
       "id": "2",
-      "name": "تحسيين",
-      "description": "عود غني مع الزعفران الفاخر والجلد في تركيبة ملكية ثابتة.",
-      "price": 850000,
+      "name": "الفجر",
+      "description": "تركيبة ساحرة، خليط مرعب",
+      "price": 1500,
       "oldPrice": null,
       "discountLabel": "",
       "isOffer": false,
-      "image": "logo.png"
+      "image": "img_1797952746915.jpg"
     }
   ]
 }
