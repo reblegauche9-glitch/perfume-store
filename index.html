@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-cms="pageTitle">Reble Gauche | دار العطور الفاخرة</title>
+    <meta name="description" content="Reble Gauche دار عطور فاخرة تقدم أرقى الروائح العالمية والتركيبات الحصرية مع عروض مميزة وطلب سريع عبر واتساب." />
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark-theme">
+    <!-- شريط الإعلان العلوي -->
+    <div class="announcement-bar">
+        <div class="announcement-track">
+            <span><i class="fa-solid fa-sparkles"></i> <span data-cms="announcement1">عروض موسمية حصرية تصل إلى 30% على باقات العطور الفاخرة</span></span>
+            <span class="dot">•</span>
+            <span><i class="fa-solid fa-gift"></i> <span data-cms="announcement2">تغليف هدايا فاخر وأنيق جاهز للإهداء</span></span>
+            <span class="dot">•</span>
+            <span><i class="fa-brands fa-whatsapp"></i> <span data-cms="announcement3">استشارة عطرية مجانية عبر واتساب</span></span>
+        </div>
+    </div>
+
+    <!-- الهيدر -->
+    <header class="topbar" id="topbar">
+        <div class="container nav">
+            <a href="#home" class="brand" aria-label="Reble Gauche">
+                <span class="brand-emblem">
+                    <img src="images/logo.png" alt="شعار Reble Gauche" class="brand-logo-img" />
+                </span>
+                <span class="brand-text">
+                    <strong data-cms="brandName">REBLE GAUCHE</strong>
+                    <small data-cms="brandSubtitle">HAUTE PARFUMERIE</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="قائمة التصفح">
+                <a href="#home" data-cms="navHome">الرئيسية</a>
+                <a href="#offers" class="nav-highlight" data-cms="navOffers">العروض</a>
+                <a href="#products" data-cms="navProducts">المجموعة</a>
+                <a href="#about" data-cms="navAbout">فلسفتنا</a>
+                <a href="#contact" data-cms="navContact">تواصل</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="favFilterBtn" aria-label="عرض المفضلة" title="المفضلة">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge-count" id="favCount">0</span>
+                </button>
+                <button class="icon-btn" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a class="btn-gold nav-cta" href="#offers">
+                    <span data-cms="navCta">اكتشف العروض</span>
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- قائمة الموبايل -->
+        <div class="mobile-drawer" id="mobileDrawer">
+            <a href="#home" data-cms="navHome">الرئيسية</a>
+            <a href="#offers" data-cms="navOffers">العروض</a>
+            <a href="#products" data-cms="navProducts">المجموعة</a>
+            <a href="#about" data-cms="navAbout">فلسفتنا</a>
+            <a href="#contact" data-cms="navContact">تواصل</a>
+        </div>
+    </header>
+
+    <main id="home">
+        <!-- القسم الرئيسي Hero -->
+        <section class="hero">
+            <div class="hero-ambient" aria-hidden="true">
+                <div class="glow glow-1"></div>
+                <div class="glow glow-2"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="eyebrow">
+                        <span class="pulse-dot"></span>
+                        <span data-cms="heroBadge">إصدارات 2026 الفاخرة</span>
+                    </div>
+
+                    <h1>
+                        <span data-cms="heroTitle">عطور تُحكى</span> <br />
+                        <span class="gold-italic" data-cms="heroTitleAccent">كقصيدةٍ لا تُنسى</span>
+                    </h1>
+
+                    <p class="hero-desc" data-cms="heroDesc">
+                        في Reble Gauche نمزج أندر خلاصات العود والزهور الفرنسية والعنبر الدافئ، لنمنحك توقيعاً عطرياً يرافق حضورك ويبقى في الذاكرة طويلاً.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn-gold btn-lg" href="#products">
+                            <span data-cms="heroPrimaryBtn">استكشف المجموعة</span>
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </a>
+                        <a class="btn-outline btn-lg" href="#offers">
+                            <i class="fa-solid fa-tags"></i>
+                            <span data-cms="heroSecondaryBtn">عروض اليوم</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric">
+                            <strong data-cms="stat1Value">+1,200</strong>
+                            <span data-cms="stat1Label">عميل يثق بذوقنا</span>
+                        </div>
+                        <div class="metric">
+                            <strong data-cms="stat2Value">100%</strong>
+                            <span data-cms="stat2Label">ثبات وفوحان فاخر</span>
+                        </div>
+                        <div class="metric">
+                            <strong data-cms="stat3Value">4.9 ★</strong>
+                            <span data-cms="stat3Label">تقييم العملاء</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- العرض البصري الفاخر -->
+                <div class="hero-showcase reveal" data-delay="150">
+                    <div class="showcase-frame">
+                        <div class="showcase-arch">
+                            <img
+                                src="images/logo.png"
+                                alt="عطر Reble Gauche الفاخر"
+                                class="showcase-img is-fallback"
+                                data-cms-img="heroShowcaseImg"
+                                onerror="this.onerror=null;this.src='images/logo.png';this.classList.add('is-fallback');"
+                            />
+                            <div class="showcase-overlay"></div>
+                        </div>
+
+                        <div class="floating-badge badge-top">
+                            <div class="badge-icon"><i class="fa-solid fa-gem"></i></div>
+                            <div>
+                                <small data-cms="heroBadgeTopLabel">الأكثر طلباً</small>
+                                <strong data-cms="heroBadgeTopTitle">Velvet Oud</strong>
+                            </div>
+                        </div>
+
+                        <div class="floating-badge badge-bottom">
+                            <div class="badge-icon"><i class="fa-solid fa-percent"></i></div>
+                            <div>
+                                <small data-cms="heroBadgeBottomLabel">عرض خاص لفترة محدودة</small>
+                                <strong data-cms="heroBadgeBottomTitle">خصم يصل إلى 25%</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الباقة المميزة (باقة واحدة قابلة للإظهار والإخفاء من التطبيق) -->
+        <section class="section offers-section" id="offers">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker"><i class="fa-solid fa-fire-flame-curved"></i> <span data-cms="offersKicker">عرض حصري</span></span>
+                        <h2 data-cms="offersTitle">الباقة المميزة</h2>
+                    </div>
+                    <p data-cms="offersSubtitle">باقة مختارة بعناية بسعر استثنائي — اطلبها مباشرة عبر واتساب.</p>
+                </div>
+
+                <!-- بانر الباقة الواحدة -->
+                <div class="featured-offer-banner reveal">
+                    <div class="featured-offer-content">
+                        <span class="offer-tag" data-cms="featuredOfferTag">عرض الثنائي الفاخر</span>
+                        <h3 data-cms="featuredOfferTitle">باقة السحر الشرقي والفرنسي</h3>
+                        <p data-cms="featuredOfferDesc">
+                            احصل على عطرين بحجم 100 مل من اختيارك (العود المخملي + نسيم المحيط) مع تغليف هدايا فاخر.
+                        </p>
+                        <div class="offer-price-row">
+                            <span class="price-now" data-cms="featuredOfferPrice">1,250,000 ل.س</span>
+                            <span class="price-old" data-cms="featuredOfferOldPrice">1,550,000 ل.س</span>
+                        </div>
+
+                        <a class="btn-gold" id="featuredOfferBtn" href="https://wa.me/+963993577995" target="_blank" rel="noreferrer">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <span data-cms="featuredOfferBtn">احجز الباقة الآن</span>
+                        </a>
+                    </div>
+                    <div class="featured-offer-visual">
+                        <img
+                            src="images/logo.png"
+                            alt="باقة السحر الشرقي والفرنسي"
+                            class="is-fallback"
+                            data-cms-img="featuredOfferImg"
+                            onerror="this.onerror=null;this.src='images/logo.png';this.classList.add('is-fallback');"
+                        />
+                        <div class="offer-ribbon" data-cms="featuredOfferRibbon">LIMITED EDITION</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المنتجات الكاملة -->
+        <section class="section products-section" id="products">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker"><i class="fa-solid fa-spray-can-sparkles"></i> <span data-cms="productsKicker">الكولكشن الكامل</span></span>
+                        <h2 data-cms="productsTitle">مجموعة العطور المختارة</h2>
+                    </div>
+                    <p data-cms="productsSubtitle">تصفح جميع العطور المتوفرة لدينا، واحفظ مفضلتك أو اطلب مباشرة بضغطة زر.</p>
+                </div>
+
+                <!-- شريط البحث والفلترة -->
+                <div class="catalog-toolbar reveal">
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="searchInput" placeholder="ابحث باسم العطر أو النوتات العطرية..." aria-label="البحث عن عطر" />
+                    </div>
+
+                    <div class="filter-pills" role="tablist" aria-label="تصفية العطور">
+                        <button class="pill active" data-filter="all" data-cms="filterAll">الكل</button>
+                        <button class="pill" data-filter="offers" data-cms="filterOffers">عروض فقط</button>
+                        <button class="pill" data-filter="favorites" data-cms="filterFavorites">المفضلة</button>
+                    </div>
+                </div>
+
+                <div id="products-container" class="products-grid" aria-live="polite">
+                    <div class="loading-state">
+                        <div class="spinner"></div>
+                        <p>جاري استحضار العطور الفاخرة...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المميزات / فلسفتنا -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div>
+                        <span class="section-kicker"><i class="fa-solid fa-feather-pointed"></i> <span data-cms="aboutKicker">لماذا Reble Gauche؟</span></span>
+                        <h2 data-cms="aboutTitle">تفاصيل تصنع الفارق</h2>
+                    </div>
+                    <p data-cms="aboutSubtitle">نعتني بكل تفصيلة من لحظة اختيار العطر وحتى وصوله مغلفاً بأناقة بين يديك.</p>
+                </div>
+
+                <div class="benefits-grid">
+                    <article class="benefit-card reveal">
+                        <div class="benefit-icon"><i class="fa-solid fa-flask-vial"></i></div>
+                        <h3 data-cms="benefit1Title">تركيبات عالية الثبات</h3>
+                        <p data-cms="benefit1Desc">زيوت عطرية نقية بتركيز Eau de Parfum تدوم طويلاً وتمنحك فوحاناً متوازناً طوال اليوم.</p>
+                    </article>
+
+                    <article class="benefit-card reveal" data-delay="100">
+                        <div class="benefit-icon"><i class="fa-solid fa-gift"></i></div>
+                        <h3 data-cms="benefit2Title">تغليف هدايا فاخر</h3>
+                        <p data-cms="benefit2Desc">كل زجاجة تُقدّم في علبة أنيقة جاهزة للإهداء مع إمكانية إضافة بطاقة إهداء مخصصة.</p>
+                    </article>
+
+                    <article class="benefit-card reveal" data-delay="200">
+                        <div class="benefit-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3 data-cms="benefit3Title">استشارة عطرية مجانية</h3>
+                        <p data-cms="benefit3Desc">محتار في الاختيار؟ فريقنا يساعدك عبر واتساب لاختيار العطر الأنسب لشخصيتك ومناسبتك.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الدعوة للتواصل CTA -->
+        <section class="section cta-section">
+            <div class="container">
+                <div class="cta-banner reveal">
+                    <div class="cta-content">
+                        <span class="section-kicker"><i class="fa-brands fa-whatsapp"></i> <span data-cms="ctaKicker">طلب خاص</span></span>
+                        <h2 data-cms="ctaTitle">تبحث عن عطر معين أو هدية مميزة؟</h2>
+                        <p data-cms="ctaDesc">أرسل لنا اسم العطر أو الميزانية وسنرشح لك أفضل الخيارات والعروض المتاحة فوراً.</p>
+                    </div>
+                    <a class="btn-gold btn-lg" id="ctaWhatsappBtn" href="https://wa.me/+963993577995" target="_blank" rel="noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span data-cms="ctaBtn">تحدث معنا الآن</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="site-footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand">
+                    <span class="brand-emblem">
+                        <img src="images/logo.png" alt="شعار Reble Gauche" class="brand-logo-img" />
+                    </span>
+                    <span class="brand-text">
+                        <strong data-cms="brandName">REBLE GAUCHE</strong>
+                        <small data-cms="brandSubtitle">HAUTE PARFUMERIE</small>
+                    </span>
+                </div>
+                <p data-cms="footerDesc">متجر متخصص في أرقى العطور العالمية والشرقية بلمسة فاخرة وتجربة تسوق سلسة عبر واتساب.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-cms="footerLinksTitle">روابط سريعة</h4>
+                <a href="#home" data-cms="navHome">الرئيسية</a>
+                <a href="#offers" data-cms="navOffers">العروض</a>
+                <a href="#products" data-cms="navProducts">المجموعة</a>
+                <a href="#about" data-cms="navAbout">فلسفتنا</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4 data-cms="footerContactTitle">تواصل مباشر</h4>
+                <a id="footerWhatsappLink" href="https://wa.me/+963993577995" target="_blank" rel="noreferrer">
+                    <i class="fa-brands fa-whatsapp"></i> <span data-cms="whatsappDisplay">+963 993 577 995</span>
+                </a>
+                <p class="footer-note"><i class="fa-regular fa-clock"></i> <span data-cms="footerNote">متاحون يومياً للرد على استفساراتكم</span></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p data-cms="copyrightText">© 2026 Reble Gauche. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- نافذة المعاينة السريعة للعطر -->
+    <div class="modal-backdrop" id="quickViewModal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" id="modalClose" aria-label="إغلاق">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- إشعار Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
