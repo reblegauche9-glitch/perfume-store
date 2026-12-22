@@ -1,0 +1,48 @@
+{
+  "content": {
+    "brandName": "REBLE GAUCHE",
+    "whatsappNumber": "+963993577995",
+    "whatsappDisplay": "+963993577995",
+    "announcement1": "عروض موسمية حصرية تصل إلى 30% على باقات العطور الفاخرة",
+    "heroDesc": "في Reble Gauche نمزج أندر خلاصات العود والزهور الفرنسية والعنبر الدافئ، لنمنحك توقيعاً عطرياً يرافق حضورك ويبقى في الذاكرة طويلاً.",
+    "heroShowcaseImg": "logo.png",
+    "showFeaturedOffer": "true",
+    "featuredOfferTag": "عرض الثنائي الفاخر",
+    "featuredOfferTitle": "باقة السحر الشرقي والفرنسي",
+    "featuredOfferDesc": "احصل على عطرين بحجم 100 مل من اختيارك (العود المخملي + نسيم المحيط) مع تغليف هدايا فاخر.",
+    "featuredOfferPrice": "1,250,000 ل.س",
+    "featuredOfferOldPrice": "1,550,000 ل.س",
+    "featuredOfferImg": "logo.png",
+    "defaultTheme": "dark",
+    "themeBg": "#110b16",
+    "themeBgElevated": "#1b1224",
+    "themeBgSoft": "#261933",
+    "themeText": "#f7f3ec",
+    "themeMuted": "#bfb4c7",
+    "themeGold": "#d4a238",
+    "themeGoldLight": "#f2cf78",
+    "themeGoldDark": "#9c721f"
+  },
+  "products": [
+    {
+      "id": "1",
+      "name": "Midnight Rose",
+      "description": "خلطة ساحرة تجمع بين الوردة الدافئة والعود والفانيلا الفاخرة.",
+      "price": 550000,
+      "oldPrice": 700000,
+      "discountLabel": "خصم 21%",
+      "isOffer": true,
+      "image": "logo.png"
+    },
+    {
+      "id": "2",
+      "name": "Velvet Oud",
+      "description": "عود غني مع الزعفران الفاخر والجلد في تركيبة ملكية ثابتة.",
+      "price": 850000,
+      "oldPrice": null,
+      "discountLabel": "",
+      "isOffer": false,
+      "image": "logo.png"
+    }
+  ]
+}
